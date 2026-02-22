@@ -126,7 +126,7 @@ export function FinalSurprise() {
               </div>
 
               <p className="font-serif text-2xl text-primary mt-3">
-                {"Te amo, Leleh!"}
+                {"Feliz Aniversario, Leleh!"}
               </p>
             </div>
           </div>

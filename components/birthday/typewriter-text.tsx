@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from "react"
 import { Heart } from "lucide-react"
 
-const MESSAGE = `Leleh, voce ilumina minha vida como as velinhas desse bolo. Cada risada sua e uma melodia que faz meu coracao dancar. Que seu sorriso continue sendo meu lugar favorito no mundo. Voce merece tudo de mais lindo que a vida pode oferecer, porque voce e, sem duvida, a pessoa mais incrivel que eu ja conheci. Feliz aniversario, minha melhor amiga. Te amo infinitamente.`
+const MESSAGE = `Leleh, voce ilumina minha vida como as velinhas desse bolo. Cada risada sua e uma melodia que faz meu coracao dancar. Que seu sorriso continue sendo meu lugar favorito no mundo. Voce merece tudo de mais lindo que a vida pode oferecer, porque voce e, sem duvida, a pessoa mais incrivel que eu ja conheci. Feliz aniversario.`
 
 export function TypewriterText() {
   const [displayedText, setDisplayedText] = useState("")
